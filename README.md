@@ -1,6 +1,6 @@
 # Deep Autoencoder for FashionMNIST Image Reconstruction
 
-## 📌 Overview
+## Overview
 
 This project implements a fully connected deep autoencoder trained on the FashionMNIST dataset.  
 The model learns a compressed latent representation of images and reconstructs them with minimal loss using unsupervised learning.
@@ -9,7 +9,7 @@ The encoder compresses each image from a 256-dimensional vector down to a 3-dime
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 **Encoder:**
 ```
@@ -31,7 +31,7 @@ Activation functions:
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 - Dataset: FashionMNIST
 - Image size: 28×28 → resized to 16×16
@@ -39,7 +39,7 @@ Activation functions:
 
 ---
 
-## ⚙️ Technologies Used
+## Technologies Used
 
 - Python
 - PyTorch
@@ -48,7 +48,7 @@ Activation functions:
 
 ---
 
-## 🚀 Training Details
+## Training Details
 
 - Loss Function: Binary Cross Entropy (BCELoss)
 - Optimizer: Adam
@@ -58,7 +58,7 @@ Activation functions:
 
 ---
 
-## 📊 Results
+## Results
 
 - Final Reconstruction Accuracy: ~94%
 - Stable convergence across training epochs
@@ -66,7 +66,7 @@ Activation functions:
 
 ---
 
-## 🖼️ Sample Output
+## Sample Output
 
 The model reconstructs input images with high similarity, preserving overall structure while compressing information into a 3D latent space.
 
@@ -74,7 +74,7 @@ The model reconstructs input images with high similarity, preserving overall str
 
 ---
 
-## 📈 Key Features
+## Key Features
 
 - Fully connected autoencoder architecture
 - Extreme dimensionality reduction (256 → 3)
@@ -83,7 +83,7 @@ The model reconstructs input images with high similarity, preserving overall str
 
 ---
 
-## 💾 How to Run
+## How to Run
 
 ```bash
 pip install torch torchvision matplotlib
@@ -92,7 +92,7 @@ python autoencoder.py
 
 ---
 
-## 📌 Notes
+## Notes
 
 * This model prioritizes compression over perfect reconstruction.
 * The 3-dimensional latent space is intentionally very restrictive.
@@ -100,6 +100,6 @@ python autoencoder.py
 
 ---
 
-## 🧾 License
+## License
 
 This project is for educational purposes only.
