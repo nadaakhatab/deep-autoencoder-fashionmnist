@@ -1,4 +1,4 @@
-# Deep Autoencoder for FashionMNIST Image Reconstruction
+# Deep Autoencoder for FashionMNIST Image Compression and Reconstruction
 
 ## Overview
 
